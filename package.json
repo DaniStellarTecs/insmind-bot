@@ -1,0 +1,24 @@
+{
+  "name": "insmind-bot",
+  "version": "0.0.0",
+  "description": "A bot for insMind",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com-work:DaniStellarTecs/insmind-bot.git"
+  },
+  "license": "ISC",
+  "author": "Daniel Bronshtein",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "prepare:module": "[ -d node_modules ] || ( npm install && npm audit fix )",
+    "prepare:chrome": "[ -d .cache ] || ( npx puppeteer browsers install chrome )",
+    "prepare": "npm run prepare:module && npm run prepare:chrome",
+    "start": "npm run prepare && npm run main",
+    "test": "echo i dont know yet",
+    "main": "node main.js"
+  },
+  "dependencies": {
+    "playwright": "^1.54.2"
+  }
+}
